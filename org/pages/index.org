@@ -28,3 +28,10 @@ Org-authored. The `/pageN/' archive pages do not use this file.
 <p><a href="https://www.linkedin.com/newsletters/kartavya-path-path-of-duty-7211363300905738240" target="_blank" rel="noopener noreferrer">Short essays on engineering leadership and management. ↗</a></p>
 </section>
 #+end_export
+
+#+begin_export html
+<section class="home-section" aria-labelledby="research-signal">
+<h2 id="research-signal"><a href="https://systemhalted.in/research/">Research Signal</a></h2>
+<p>An AI-generated weekly academic research briefing and knowledge base covering machine learning, computing systems, software engineering, science and mathematics. Explore <a href="https://systemhalted.in/research/">the latest issue</a>, <a href="https://systemhalted.in/research/papers/">research papers</a> and <a href="https://systemhalted.in/research/concepts/">foundational concepts</a>.</p>
+</section>
+#+end_export

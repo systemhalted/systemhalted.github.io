@@ -95,19 +95,30 @@ First-person writing on life, work, memory, and opinion.
 ** Life Events
 Milestones, years in review, and remembering people who mattered.
 
+* Science and Mathematics
+:PROPERTIES:
+:CUSTOM_ID: science_math
+:END:
+Natural sciences, astronomy, mathematics, and research.
+** Science
+Physics, chemistry, and other natural sciences, often through a research paper.
+
+** Astronomy
+The night sky, telescopes, and how the universe works.
+
+** Mathematics
+Mathematical ideas and their uses: graph theory, numbers, and proofs.
+
 * Hobbies, Travel, and Exploration
 :PROPERTIES:
 :CUSTOM_ID: hobbies_travel
 :END:
-Astronomy, sports, travel, and other hobbies.
-** Astronomy
- Posts on Astronomy
-
+Sports, travel, and other hobbies.
 ** Travel
 Trips and places, written as they happened.
 
 ** Sports & Hobbies
-Cricket, football, cycling, astronomy, and other things done for their own sake.
+Cricket, football, cycling, and other things done for their own sake.
 
 * Meta and Formats
 :PROPERTIES:

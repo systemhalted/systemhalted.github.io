@@ -1,4 +1,4 @@
-#+TITLE: AI Governance Needs Accountability, Not Just Principles
+#+TITLE: Who Is Accountable for AI? 
 #+DESCRIPTION: On AI ethics, software responsibility, collective intelligence, and why new technological rights need institutions that can actually enforce them.
 #+DATE: 2026-08-21
 #+CATEGORIES: AI, Politics & Governance

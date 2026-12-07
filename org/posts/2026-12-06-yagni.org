@@ -1,0 +1,92 @@
+#+TITLE: YAGNI Does Not Mean Ignoring the Future
+#+DESCRIPTION: What cutting loops in polymers means and how graph theory helps explain it.
+#+DATE: 2026-12-04
+#+CATEGORIES: Software Engineering
+#+TAGS: Software Architecture, YAGNI, Extreme Programming, Evolutionary Architecture
+#+COMMENTS: true
+
+I recently came across a discussion on LinkedIn (can't find the post or my comment on it anymore) arguing that YAGNI is one of the worst pieces of advice we could give software engineers. The argument was that good engineering requires us to think beyond immediate requirements, anticipate change, and make architectural decisions that reduce the cost of future changes.
+
+I agree with much of that argument, except that I do not see how any of it contradicts YAGNI.
+
+** What does YAGNI mean?
+
+YAGNI stands for "You Ain’t Gonna Need It." It is a principle rooted in Extreme Programming (XP) that discourages engineers from implementing capabilities before they are needed.
+
+The literal expansion of an acronym, however, does not necessarily capture the full meaning of the principle it represents. There is a fundamental difference between designing a system that can accommodate change and designing a system around anticipated changes. YAGNI discourages the latter when those changes are speculative.
+
+** Thinking ahead is not building ahead
+
+Suppose we are building an application that currently supports one payment provider. We know that the business may introduce additional payment providers in the future.
+
+Should we build integrations with multiple payment providers today? Probably not.
+
+Should we design the application so that the payment processing logic is not scattered throughout the codebase? Absolutely.
+
+The second decision makes the software easier to understand, test, maintain, and modify. It provides value even if we never introduce another payment provider.
+
+Clear boundaries, loose coupling, encapsulation, and separation of concerns are good engineering practices. None of these contradict YAGNI.
+
+Martin Fowler explicitly addresses this in his article on YAGNI:
+
+#+begin_quote
+Yagni is not a justification for neglecting the health of your code base. Yagni requires (and enables) malleable code.
+#+end_quote
+
+Malleable code is code that can be changed relatively easily as our understanding of the problem evolves.
+
+** The cost of anticipating change
+
+We often discuss the cost of changing software but underestimate the cost of preparing for changes that may never happen.
+
+Every speculative capability or premature abstraction comes with a cost:
+
+- Time spent designing and implementing it.
+- Additional code to understand and maintain.
+- Additional testing requirements.
+- Increased cognitive and operational complexity.
+- Constraints imposed on future design decisions.
+
+Our understanding of the problem domain also evolves. What appears to be a reasonable abstraction today may turn out to be the wrong abstraction six months from now.
+
+We may eventually spend more time removing an abstraction than we would have spent introducing it when the need became clear.
+
+** When should we invest early?
+
+Not every architectural decision can or should be deferred.
+
+Decisions about data ownership, security boundaries, public contracts, and data models can be expensive to reverse. Engineers must consider the consequences of postponing such decisions.
+
+When evaluating a design decision, we should ask:
+
+- What value does this decision provide today?
+- How much do we know about the anticipated requirement?
+- What is the cost of implementing it now?
+- What is the cost of implementing it later?
+- Does this decision preserve our options or commit us to a particular future?
+
+Sometimes, investing early is the right engineering decision. Sometimes, waiting allows us to make a better decision with more information.
+
+YAGNI does not eliminate the need for engineering judgment. It requires it.
+
+** YAGNI and evolutionary architecture
+
+Evolutionary architecture recognizes that our understanding of requirements, technology, and business needs changes over time. YAGNI helps us avoid committing resources to assumptions that have not yet been validated. Therefore, YAGNI and evolutionary architecture are complementary.
+
+For this approach to work, however, we must continuously invest in the health of our codebase through refactoring, automated testing, sound design, and managing technical debt.
+
+Using YAGNI as an excuse to avoid these investments defeats its purpose.
+
+** Conclusion
+
+Good architecture is not about predicting the future accurately. It is about reducing the cost of adapting when the future becomes clearer.
+
+We should anticipate change, understand the problem domain, recognize constraints, and make deliberate architectural decisions. We should also recognize that implementing something before it is needed has a cost.
+
+YAGNI is not a principle against architectural foresight. It is a principle against speculative implementation.
+
+We can think about tomorrow without having to build everything today.
+
+References
+
+* Martin Fowler, Yagni, https://martinfowler.com/bliki/Yagni.html

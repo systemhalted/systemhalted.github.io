@@ -1,8 +1,8 @@
 #+TITLE: From Cotton to Data: What History Can Teach Us About AI
 #+DESCRIPTION: What the cotton trade between Britain, India and the United States can teach us about India's role in the global AI economy.
 #+DATE: 2026-12-30
-#+CATEGORIES: AI, History, Technology
-#+TAGS: ai, india, cotton, industrial-revolution, colonialism, data, economics
+#+CATEGORIES: AI, Society & Economy
+#+TAGS: ai, india, united-states, economy, data, technology, opinion
 #+COMMENTS: true
 
 I came across an interesting [[https://lnkd.in/p/gHCNnbMn][discussion on LinkedIn]] about a statement made by Harshil Mathur, co-founder and CEO of Razorpay.

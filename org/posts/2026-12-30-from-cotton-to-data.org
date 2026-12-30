@@ -1,0 +1,55 @@
+#+TITLE: From Cotton to Data: What History Can Teach Us About AI
+#+DESCRIPTION: What the cotton trade between Britain, India and the United States can teach us about India's role in the global AI economy.
+#+DATE: 2026-12-30
+#+CATEGORIES: AI, History, Technology
+#+TAGS: ai, india, cotton, industrial-revolution, colonialism, data, economics
+#+COMMENTS: true
+
+I came across an interesting [[https://lnkd.in/p/gHCNnbMn][discussion on LinkedIn]] about a statement made by Harshil Mathur, co-founder and CEO of Razorpay.
+
+Responding to a photograph of a waiter in Bengaluru wearing cameras to reportedly collect data for training robots, Harshil drew a parallel with British colonial history. Britain bought cheap cotton from India and sold manufactured textiles back to Indians. Today, he argued, India is supplying inexpensive data to AI companies that could eventually develop technologies to replace Indian workers.
+
+In response, Ramesh Gopalan pointed out that Britain sourced considerably more cotton from the American South than from India, except during the American Civil War.
+
+This got me thinking. If both India and the United States supplied raw cotton to Britain, why did their economies develop so differently?
+
+Mr. Gopalan is largely correct about American cotton exports. In 1860, Britain imported approximately 1.12 billion pounds of raw cotton from the United States, compared to 204 million pounds from its East Indian possessions.
+
+However, the American Civil War was not the only exception. Historical trade records show that India supplied more cotton than the United States by weight in both 1866 and 1869, after the war had ended.
+
+But the quantity of cotton supplied is perhaps the less interesting part of this discussion.
+
+Before the Industrial Revolution, India was one of the world's leading producers and exporters of finished textiles. British industrialization and colonial trade policies, among other economic factors, gradually weakened India's traditional manufacturing industries. India increasingly became an exporter of agricultural commodities and an importer of manufactured goods.
+
+During the American Civil War, British demand for Indian cotton increased significantly. Some Indian farmers and merchants benefited from this demand. Many farmers, however, borrowed money to expand cotton cultivation. When American cotton supplies recovered, cotton prices fell, leaving many Indian farmers in debt.
+
+India eventually developed its own modern textile mills, particularly in Bombay, but its ability to pursue independent economic and industrial policies remained constrained under colonial rule.
+
+Meanwhile, cotton became a major source of wealth for the United States. By 1840, cotton exports were worth more than all other American exports combined.
+
+The cotton trade contributed to the growth of American banking, shipping, commerce and transportation. The United States also developed its own textile manufacturing industry, particularly in the northern states.
+
+This prosperity, however, came at an enormous human cost. Cotton production strengthened slavery in the American South. The South itself remained heavily dependent on agriculture while the North became increasingly industrialized.
+
+An important difference was that the United States, as an independent nation, could formulate its own trade and industrial policies. India, as a colony, did not have the same freedom.
+
+Coming back to Harshil's observation, I do not think selling data to foreign AI companies is necessarily a problem.
+
+The problem arises when we become comfortable with being only a supplier of data.
+
+Are we using the economic opportunities created by AI to build our own research capabilities, intellectual property, foundational technologies and competitive products? Are the people whose work generates this data adequately compensated? Do they have a say in how their data is used?
+
+India today has something it did not have two centuries ago: the freedom to make its own economic and technological choices.
+
+We should make good use of it.
+
+The lesson from history is not that we should stop supplying raw materials to the world. It is that we should also develop the ability to turn those raw materials into valuable products ourselves.
+
+*References*
+
+1. [[https://lnkd.in/p/gHCNnbMn][The original LinkedIn discussion]]
+2. [[https://en.wikisource.org/wiki/Page:The_American_Cyclop%C3%A6dia_(1879)_Volume_V.djvu/413][Historical cotton import statistics, The American Cyclopædia, 1879]]
+3. [[https://www.nber.org/papers/w10586][India's De-Industrialization Under British Rule, NBER]]
+4. [[https://www.nps.gov/articles/industry-and-economy-during-the-civil-war.htm][Industry and Economy during the Civil War, US National Park Service]]
+5. [[https://www.nber.org/papers/w9182][Path Dependence and the Origins of Cotton Textile Manufacturing in New England, NBER]]
+6. [[https://academic.oup.com/book/26563][Bombay's People, 1860–98, Oxford University Press]]
